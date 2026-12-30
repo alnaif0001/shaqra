@@ -1,0 +1,631 @@
+{
+ "city": "شقراء وأشيقر",
+ "updated": "2026-12-30",
+ "source": "https://shaqra.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "shaqra-town",
+   "name": "بلدة شقراء القديمة",
+   "area": "شقراء، البلدة القديمة",
+   "about": "بيوت التجار والقضاة في مكان واحد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%84%D8%AF%D8%A9%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9",
+   "page": "https://shaqra.naifalduraywish.com/shaqra-old-town.html",
+   "geo": [
+    25.24833,
+    45.25278
+   ]
+  },
+  {
+   "id": "subaie",
+   "name": "قصر السبيعي",
+   "area": "شقراء، جنوب غرب البلدة القديمة",
+   "about": "بيت المال اللي نزل فيه الملك عبدالعزيز",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%B3%D8%A8%D9%8A%D8%B9%D9%8A%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/subaie-palace.html"
+  },
+  {
+   "id": "majlis",
+   "name": "سوق المجلس",
+   "area": "شقراء، غرب الجامع الكبير",
+   "about": "السوق الكبير، وأهل البادية يسمونه الماقفة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/shaqra-souqs.html"
+  },
+  {
+   "id": "hulaywah",
+   "name": "سوق حليوة",
+   "area": "شقراء، عند باب الطلحة",
+   "about": "سوق انبنى لأن السوق الأول ضاق بأهله",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%AD%D9%84%D9%8A%D9%88%D8%A9%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/shaqra-souqs.html"
+  },
+  {
+   "id": "husayni",
+   "name": "المسجد الحسيني",
+   "area": "شقراء، شمال البلدة القديمة",
+   "about": "تحته مصلى كامل للشتاء",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86%D9%8A%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/shaqra-old-town.html"
+  },
+  {
+   "id": "shaqra-wall",
+   "name": "سور شقراء وأبوابه",
+   "area": "شقراء، حول البلدة القديمة",
+   "about": "سوران بينهما 84 سنة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D8%B1%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/shaqra-old-town.html"
+  },
+  {
+   "id": "shaqra-towers",
+   "name": "مراقب شقراء",
+   "area": "شقراء، الجبال المحيطة بالبلدة",
+   "about": "ثلاثة أبراج حجر كانت عيون البلدة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D9%82%D8%A8%20%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/shaqra-old-town.html"
+  },
+  {
+   "id": "dar-abdullatif",
+   "name": "دار ومكتبة العبداللطيف",
+   "area": "شقراء، الساحة المقابلة للمسجد الحسيني",
+   "about": "بيت قاض صار دار وثائق",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%A7%D8%B1%20%D9%88%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/museums.html"
+  },
+  {
+   "id": "hadrat-museum",
+   "name": "متحف الحدرات",
+   "area": "شقراء، المدينة",
+   "about": "قصة قافلة شقراء السنوية",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%AD%D8%AF%D8%B1%D8%A7%D8%AA%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/museums.html"
+  },
+  {
+   "id": "ushaiger-town",
+   "name": "بلدة أشيقر التراثية",
+   "area": "أشيقر، البلدة القديمة",
+   "about": "400 بيت طين رمم أهلها أغلبها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A3%D8%B4%D9%8A%D9%82%D8%B1%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9",
+   "page": "https://shaqra.naifalduraywish.com/ushaiger.html",
+   "note": "الممرات مفتوحة للمشي، ومرشدون يستقبلون الزوار كل يوم في النهار (صحيفة الرياض، أكتوبر 2026)",
+   "geo": [
+    25.339751,
+    45.191235
+   ]
+  },
+  {
+   "id": "ushaiger-jami",
+   "name": "الجامع وساحة المجلس",
+   "area": "أشيقر، وسط البلدة",
+   "about": "ساحة فيها كل خدمات البلدة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A7%D9%85%D8%B9%20%D8%A3%D8%B4%D9%8A%D9%82%D8%B1%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85",
+   "page": "https://shaqra.naifalduraywish.com/ushaiger.html"
+  },
+  {
+   "id": "ushaiger-mosques",
+   "name": "مسجد الفيلقية ومسجد الشمال",
+   "area": "أشيقر، غرب الساحة وشمال البلدة",
+   "about": "مسجدان صغيران وراءهما تاريخ كبير",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%81%D9%8A%D9%84%D9%82%D9%8A%D8%A9%20%D8%A3%D8%B4%D9%8A%D9%82%D8%B1",
+   "page": "https://shaqra.naifalduraywish.com/ushaiger.html"
+  },
+  {
+   "id": "ushaiger-gates",
+   "name": "سور أشيقر وأبوابه الأربعة",
+   "area": "أشيقر، حول البلدة القديمة",
+   "about": "سور كبير وفي بطنه تسعة أسوار",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A3%D8%B4%D9%8A%D9%82%D8%B1%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9",
+   "page": "https://shaqra.naifalduraywish.com/ushaiger.html"
+  },
+  {
+   "id": "salem-museum",
+   "name": "متحف السالم",
+   "area": "أشيقر، عند مدخل البلدة",
+   "about": "أول باب تطرقه في أشيقر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%85%20%D8%A3%D8%B4%D9%8A%D9%82%D8%B1",
+   "page": "https://shaqra.naifalduraywish.com/museums.html"
+  },
+  {
+   "id": "dar-turath",
+   "name": "دار التراث",
+   "area": "أشيقر، داخل البلدة القديمة",
+   "about": "12 بيتًا رجعت بيتًا واحدًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%20%D8%A3%D8%B4%D9%8A%D9%82%D8%B1",
+   "page": "https://shaqra.naifalduraywish.com/museums.html"
+  },
+  {
+   "id": "ibn-isa-house",
+   "name": "بيت المؤرخ ابن عيسى",
+   "area": "أشيقر، البلدة القديمة",
+   "about": "بيت مؤرخ من أهل البلدة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%A4%D8%B1%D8%AE%20%D8%A7%D8%A8%D9%86%20%D8%B9%D9%8A%D8%B3%D9%89%20%D8%A3%D8%B4%D9%8A%D9%82%D8%B1",
+   "page": "https://shaqra.naifalduraywish.com/ushaiger-documents.html"
+  },
+  {
+   "id": "ushaiger-palms",
+   "name": "نخيل أشيقر وآبارها",
+   "area": "أشيقر، أطراف البلدة",
+   "about": "كل زقاق آخره نخل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D8%B4%D9%8A%D9%82%D8%B1",
+   "page": "https://shaqra.naifalduraywish.com/ushaiger-mountain.html"
+  },
+  {
+   "id": "ushaiger-jabal",
+   "name": "جبل أشيقر",
+   "area": "أشيقر، شمال البلدة",
+   "about": "المكان اللي منه سموها أشيقر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%A3%D8%B4%D9%8A%D9%82%D8%B1",
+   "page": "https://shaqra.naifalduraywish.com/ushaiger-mountain.html"
+  },
+  {
+   "id": "qarain",
+   "name": "القرائن: غسلة والوقف",
+   "area": "القرائن، جنوب شقراء",
+   "about": "قريتان بينهما واد واسم واحد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A6%D9%86%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/old-path.html"
+  },
+  {
+   "id": "old-path",
+   "name": "الدرب القديم بين شقراء وأشيقر",
+   "area": "من شقراء إلى أشيقر عبر الفرعة",
+   "about": "15 كم كان الناس يمشونها قبل السيارات",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%81%D8%B1%D8%B9%D8%A9%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/old-path.html"
+  },
+  {
+   "id": "qasab-salt",
+   "name": "ممالح القصب",
+   "area": "القصب، السبخة جنوب المدينة",
+   "about": "برك تبيضّ على مهلها من شهرين إلى أربعة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%85%D8%A7%D9%84%D8%AD%20%D8%A7%D9%84%D9%82%D8%B5%D8%A8",
+   "page": "https://shaqra.naifalduraywish.com/qasab-salt.html",
+   "note": "مملحة القصب النموذجية متاحة طوال العام (سبق، ديسمبر 2026)"
+  },
+  {
+   "id": "qasab-town",
+   "name": "قرية القصب التراثية",
+   "area": "القصب",
+   "about": "بيوت طين حول قصة الملح",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D9%82%D8%B5%D8%A8%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9",
+   "page": "https://shaqra.naifalduraywish.com/qasab-village.html",
+   "note": "شتوية ملح القصب من 17 ديسمبر 2026 إلى 6 فبراير 2027، الخميس والجمعة والسبت (سبق)"
+  },
+  {
+   "id": "akrashiyah",
+   "name": "روضة العكرشية",
+   "area": "شرق شقراء، حمادة الوشم",
+   "about": "سبعة أودية تصب في قاع واحد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D9%88%D8%B6%D8%A9%20%D8%A7%D9%84%D8%B9%D9%83%D8%B1%D8%B4%D9%8A%D8%A9%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/picnic-spots.html"
+  },
+  {
+   "id": "marat",
+   "name": "بلدة مرات التاريخية",
+   "area": "مرات",
+   "about": "محطة الملك الأولى على طريق الحجاز",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%84%D8%AF%D8%A9%20%D9%85%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9",
+   "page": "https://shaqra.naifalduraywish.com/marat-tharmada.html",
+   "geo": [
+    25.07064,
+    45.45775
+   ]
+  },
+  {
+   "id": "kumait",
+   "name": "جبل كميت وغديره",
+   "area": "مرات، بجوار البلدة القديمة",
+   "about": "جبل أحمر غامق تحته بركة قديمة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D9%83%D9%85%D9%8A%D8%AA%20%D9%85%D8%B1%D8%A7%D8%AA",
+   "page": "https://shaqra.naifalduraywish.com/marat-tharmada.html"
+  },
+  {
+   "id": "tharmada",
+   "name": "ثرمداء ومسجد الزرقاء",
+   "area": "ثرمداء، شمال شرق مرات",
+   "about": "مسجد سكت 1422هـ ودخل مشروع الترميم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AB%D8%B1%D9%85%D8%AF%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/marat-tharmada.html"
+  },
+  {
+   "id": "uthaythiyah",
+   "name": "أثيثية",
+   "area": "أثيثية، جنوب شقراء بنحو 25 كم",
+   "about": "جبال مثل أحجار القدر وعلى راسها محاريب",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D8%AB%D9%8A%D8%AB%D9%8A%D8%A9",
+   "page": "https://shaqra.naifalduraywish.com/marat-tharmada.html"
+  },
+  {
+   "id": "dhoq-deera",
+   "name": "ذوق الديرة",
+   "area": "شقراء، ويوصل لأشيقر",
+   "about": "المندي لحم ودجاج، والمدفون، وبرمة تيس بلدي بمرقها وبطاطسها، ومعها قسم للشعبيات والإيدامات. القائمة تنتهي بكنافة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B0%D9%88%D9%82%20%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A9%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "midyaf",
+   "name": "المضياف الذهبي",
+   "area": "شقراء، ويوصل لأشيقر",
+   "about": "هنا تلقى المرقوق بلحم الحاشي، ومعه القرصان والجريش. الدجاج يسوونه مندي ومظبي ومضغوط وعلى الفحم، والحاشي مضغوط أو مع رز شعبي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B6%D9%8A%D8%A7%D9%81%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "murshid",
+   "name": "مطعم المرشد",
+   "area": "شقراء، ويوصل لأشيقر",
+   "about": "اطلب «ثنائية المرشد»: جريش وقرصان في صحن واحد. وعنده رز شعبي ومثلوثة ومندي دجاج ولحم وحاشي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%85%D8%B1%D8%B4%D8%AF%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "oct25",
+   "name": "25 أكتوبر (25 Oct)",
+   "area": "شقراء، حي الشفاء، طريق الملك عبدالله",
+   "about": "من أعلى مقاهي شقراء تقييم في فورسكوير: 9.4 من 10، وعليه أكثر من 60 تعليق. مقهى قهوة مختصة على طريق الملك عبدالله.",
+   "map": "https://www.google.com/maps/search/?api=1&query=25%20Oct%20Coffee%20Shaqra",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "filfil-festival",
+   "name": "مهرجان فلفل شقراء",
+   "area": "شقراء",
+   "about": "كل صيف يعرض مزارعو شقراء حبحرهم، والأسر المنتجة تقدم منه الدقوس وأطباق جديدة. النسخة السادسة بدأت 23 يوليو 2026 ومدتها 10 أيام في قاعة المعارض التابعة للبلدية، وكتبت الجزيرة إن زوار بعض الأيام وصلوا 33 ألف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%A7%D8%B9%D8%A9%20%D8%A8%D9%84%D8%AF%D9%8A%D8%A9%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1%20%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D8%A7%D8%AA",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "maqloobat-hara",
+   "name": "مقلوبة الحارة",
+   "area": "شقراء، طريق الملك عبدالله",
+   "about": "المقلوبة بالدجاج والخضار مع الطحينة، ومنها نسخة بالحاشي. وعندهم صحن اسمه «نجدية»، كبسة دجاج معها صلصة طماطم حارة، وصيادية دجاج.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%84%D9%88%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AD%D8%A7%D8%B1%D8%A9%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "iqtisad",
+   "name": "مطعم الاقتصاد البخاري",
+   "area": "شقراء، شارع الحجاز",
+   "about": "رز بخاري على شارع الحجاز. مذكور في قائمة زوار على فورسكوير، والصحيفة المحلية دلّت الناس بمكانه في 2023.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "shawa-square",
+   "name": "ساحة الشواء (BBQ Square)",
+   "area": "شقراء، سوق الأندلس، طريق الملك عبدالعزيز",
+   "about": "برجر ومشويات، ومكانه في سوق الأندلس. يوصل كذلك لأشيقر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=BBQ%20Square%20%D8%B3%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%A1%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "reef-baghdadi",
+   "name": "الريف البغدادي",
+   "area": "شقراء، ويوصل لأشيقر",
+   "about": "مطبخ عراقي في الوشم: سمك مسقوف، ومجرمش وعرايس عراقية، وكباب وأوصال، وصواني فرن. ومعه فطاير ومناقيش وعصيرات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%B1%D9%8A%D9%81%20%D8%A7%D9%84%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF%D9%8A%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "homsani",
+   "name": "فلافل الحمصاني",
+   "area": "شقراء، حي الروضة، طريق الملك عبدالعزيز",
+   "about": "فطور شامي: فلافل وفول قلابة ومسبحة وفخار بالبيض أو اللحم. وإذا أنتم جماعة فيه صحن اسمه «فطور الباشا».",
+   "map": "https://www.google.com/maps/search/?api=1&query=Falafel%20Al%20Humousani%20%D9%81%D9%84%D8%A7%D9%81%D9%84%20%D8%A7%D9%84%D8%AD%D9%85%D8%B5%D8%A7%D9%86%D9%8A%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "ghawar",
+   "name": "مطبق ومعصوب غوار",
+   "area": "شقراء، ويوصل لأشيقر",
+   "about": "الحنيني النجدي على نفس القائمة مع المعصوب والعريكة بالتمر. ومطبق حالي ومالح، وشاي عدني بالحليب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A8%D9%82%20%D9%88%D9%85%D8%B9%D8%B5%D9%88%D8%A8%20%D8%BA%D9%88%D8%A7%D8%B1%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dd",
+   "name": "يومي ولذيذ (D&D)",
+   "area": "شقراء، حي الشفاء، طريق الملك سعود",
+   "about": "مطعم الديرة للباستا من أكتوبر 2014. الفريدو بالدجاج المشوي هو الأكثر طلب عندهم، والبرجر يسوونه بلحم الحاشي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=D%26D%20Daily%20%26%20Delicious%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "thick",
+   "name": "ثيك بيتزا (THICK Neapolitan Pizza)",
+   "area": "شقراء، شقراء سكوير، طريق الملك فهد",
+   "about": "بيتزا على الطريقة النابولية في مجمع شقراء سكوير بحي الشفاء.",
+   "map": "https://www.google.com/maps/search/?api=1&query=THICK%20Neapolitan%20Pizza%20Shaqra",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "grid",
+   "name": "قريد اند قريل (Grid & Grill)",
+   "area": "شقراء",
+   "about": "للي يبي ستيك: ريب آي وتندرلوين وأضلاع لحم للمشاركة، ومعها باستا وسلطات. وعنده أصناف سوشي بعد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Grid%20%26%20Grill%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "jibna-zaatar",
+   "name": "أفران جبنة وزعتر",
+   "area": "شقراء",
+   "about": "مناقيش شامية وصفيحة وقوارب، بالحبة أو ببوكسات للجمعات. ومعها بيتزا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D9%81%D8%B1%D8%A7%D9%86%20%D8%AC%D8%A8%D9%86%D8%A9%20%D9%88%D8%B2%D8%B9%D8%AA%D8%B1%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tuwaiq",
+   "name": "طويق الذهبية",
+   "area": "شقراء، ويوصل لأشيقر",
+   "about": "منتو وفرموزة ويغمش، ومعها كبة وسمبوسة وورق عنب وأقماع لبنة وزعتر. تاخذ لك صحن مشكل للطريق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D8%B7%D9%88%D9%8A%D9%82%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "samoli",
+   "name": "صامولجي",
+   "area": "شقراء، ويوصل لأشيقر وغسلة",
+   "about": "ساندوتشات صامولي للفطور من شكشوكة ومقلقل دجاج وحلومي، ومعصوب ملكي. وبوكس اللمّة يكفي الجمعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D8%A7%D9%85%D9%88%D9%84%D8%AC%D9%8A%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "nawami-bakery",
+   "name": "مخبز نوامي وحلوياته",
+   "area": "شقراء، طريق الملك فيصل",
+   "about": "خبز وفطاير وكيك وحلى من الصبح بدري لين الليل. تقييمه 9.3 من 10 في فورسكوير، من أعلى التقييمات في شقراء.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Nawami%20Bakery%20%26%20Sweets%20%D9%86%D9%88%D8%A7%D9%85%D9%8A%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "hatab",
+   "name": "مخبز الحطب",
+   "area": "شقراء، ويوصل لأشيقر",
+   "about": "خبز ساوردو وتوست بر، وفيه كليجا ومعمول تمر وشابورة تاخذها معك للطريق. وسلطات وساندوتشات جاهزة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AD%D8%B7%D8%A8%20%D9%85%D8%AE%D8%A8%D8%B2%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "khaliya",
+   "name": "خلية غير",
+   "area": "شقراء",
+   "about": "خلية نحل محشية جبن كريمي بالسمسم أو القرفة أو البيكان، وبلح شام مشوي محشي جبن أو فستق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AE%D9%84%D9%8A%D8%A9%20%D8%BA%D9%8A%D8%B1%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "halana",
+   "name": "حلانا غير",
+   "area": "شقراء",
+   "about": "كيك وشوكولاتة وبسبوسة وبقلاوة بالكيلو، ومعها فطاير وورق عنب. تناسبك إذا معزوم وتبي تدخل بشي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%84%D8%A7%D9%86%D8%A7%20%D8%BA%D9%8A%D8%B1%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "ahla",
+   "name": "أحلا حلى",
+   "area": "شقراء، ويوصل لأشيقر",
+   "about": "صواني شوكولاتة وكيك وبيتي فور ومعمول صغير، وبوكسات فيها بلح الشام مع الخلية والفطاير.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D8%AD%D9%84%D8%A7%20%D8%AD%D9%84%D9%89%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "iris",
+   "name": "آيرس (IRIS)",
+   "area": "شقراء، حي الشفاء، طريق الملك سعود",
+   "about": "قهوة ومخبوزات وحلى، وجلسات برا، ومكان هادي للي معه لابتوب. الدليل يذكره مفتوح 24 ساعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=IRIS%20cafe%20Shaqra%20%D8%A2%D9%8A%D8%B1%D8%B3%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "bc-cafe",
+   "name": "بي سي كافيه (BC Café)",
+   "area": "شقراء، حي الشفاء",
+   "about": "تيراميسو وكيك وفرنش توست وميني وافل مع القهوة، وتقييمه 9.2 من 10 في فورسكوير وعليه قرابة 70 تعليق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=BC%20Cafe%20Shaqra%20%D8%A8%D9%8A%20%D8%B3%D9%8A%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "bew",
+   "name": "كوفي بيو (Bew Cafe & Lounge)",
+   "area": "شقراء، طريق الملك عبدالله",
+   "about": "مقهى يفطّرك: فول وفاصوليا وشكل من البيض وبريوش حلومي، ومعها قهوة مقطرة وكيكة باسمهم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Bew%20Cafe%20%26%20Lounge%20Shaqra%20%D9%83%D9%88%D9%81%D9%8A%20%D8%A8%D9%8A%D9%88%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "chitza",
+   "name": "تشيتزا كافيه (Chitza Cafe)",
+   "area": "شقراء، حي الشفاء، طريق الملك عبدالله",
+   "about": "فيه مشب للبرد وجلسات برا، ويذكر الدليل إن فيه عروض حية. القهوة والحلى، ويفتح الصبح إلا الجمعة من الظهر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Chitza%20Cafe%20Shaqra",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "noqtat-fa",
+   "name": "قهوة نقطة فاء",
+   "area": "شقراء",
+   "about": "مقهى قهوة مختصة، وتقييمه 9.2 من 10 في قائمة مقاهي شقراء المختصة على فورسكوير.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%87%D9%88%D8%A9%20%D9%86%D9%82%D8%B7%D8%A9%20%D9%81%D8%A7%D8%A1%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "nawami-cafe",
+   "name": "قهوة نوامي",
+   "area": "شقراء، طريق الملك فيصل",
+   "about": "القهوة أخت المخبز، وفيها جلسة سطح وجلسة عند المشب. تطلب قهوة عربية أو كرك أو قهوة مقطرة، ومعها دانيش وساندوتش. وتوصل لأشيقر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Nawami%20Cafe%20%D9%82%D9%87%D9%88%D8%A9%20%D9%86%D9%88%D8%A7%D9%85%D9%8A%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "wasm",
+   "name": "وسم (WASM)",
+   "area": "شقراء، حي الشفاء، طريق الملك فهد",
+   "about": "قهوة وشاي في مكان هادي يناسب المذاكرة والشغل، والدليل يذكره مفتوح 24 ساعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=WASM%20Coffee%20Shaqra%20%D9%88%D8%B3%D9%85%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k7",
+   "name": "كي سفن (K7 Speciality Coffee)",
+   "area": "شقراء",
+   "about": "قهوة مقطرة V60 حارة وباردة، وكرواسون بالأومليت للفطور، وكنافة بالفستق للحلى.",
+   "map": "https://www.google.com/maps/search/?api=1&query=K7%20Speciality%20Coffee%20Shaqra",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tawlifa",
+   "name": "توليفة",
+   "area": "شقراء، ويوصل لغسلة",
+   "about": "مصابيب بالعسل مع الشاي، وأهل شقراء يعرفونها باسم المراهيف. وجباتي بأشكاله، وخلية، ومكسرات مدخنة، وكرك ونعناع ومغربي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AA%D9%88%D9%84%D9%8A%D9%81%D8%A9%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "chapati-karak",
+   "name": "جباتي وكرك",
+   "area": "شقراء، ويوصل لأشيقر",
+   "about": "كرك بالهيل أو الزعفران أو الزنجبيل، وجباتي محشي حلوم أو فلافل أو دجاج بالزبدة. وبوكسات كبيرة للجمعات والكشتات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D8%A7%D8%AA%D9%8A%20%D9%88%D9%83%D8%B1%D9%83%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "nuzul-shaqra",
+   "name": "نزل تراثي شقراء",
+   "area": "شقراء، شارع المسعدي",
+   "about": "فطور بوفيه يومي لنزلاء بيت الضيافة التراثي، فيه أطباق حارة وأصناف محلية وجبن، ونزيل كتب إنه طبخ بيت. وللضيوف مطبخ مشترك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D8%B2%D9%84%20%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1%20Heritage%20Guesthouse%20Shaqra",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "atyaf",
+   "name": "أطياف كافيه (Atyaf Cafe)",
+   "area": "شقراء، طريق الملك فيصل",
+   "about": "مقهى قهوة مختصة على طريق الملك فيصل، ضمن قائمة مقاهي شقراء المختصة في فورسكوير.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Atyaf%20Cafe%20Shaqra%20%D8%A3%D8%B7%D9%8A%D8%A7%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "togo",
+   "name": "توقو (togo)",
+   "area": "شقراء، حي الروضة، طريق الملك سعود",
+   "about": "قهوة وحلى تاخذها وتمشي، والمواقف قدامه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=togo%20coffee%20Shaqra%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "walnut",
+   "name": "والنت كوفي (Walnut Coffee)",
+   "area": "شقراء، حي الشفاء، طريق الملك فهد",
+   "about": "مقهى بسيط لوقفة قهوة سريعة على طريق الملك فهد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Walnut%20Coffee%20Shaqra%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "shawarmer",
+   "name": "شاورمر",
+   "area": "شقراء، حي الشفاء، طريق الملك عبدالعزيز",
+   "about": "سلسلة سعودية معروفة للشاورما، تنفعك بالليل المتأخر لأن الدليل يذكرها تفتح لين 3 الفجر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shawarmer%20Shaqra%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%B1%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "madarraj",
+   "name": "مطعم المدرج",
+   "area": "أشيقر، داخل القرية التراثية",
+   "about": "مطعم مفتوح على النخل عند مدخل القرية، بدأ في يناير 2013 بقرصان وجريش ومرقوق من طبخ أهل البلدة. الصحن بالوزن، والغداء يوم الجمعة حسب ما كتبه الزوار من 2015 إلى 2021. زائر في نوفمبر 2025 جاء وسط الأسبوع وما لقى مفتوح إلا المتحف، فاسأل قبل تمشي عليه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ushaiger%20Heritage%20Village%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A3%D8%B4%D9%8A%D9%82%D8%B1%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "rabie-ushaiger",
+   "name": "أكل ربيع أشيقر",
+   "area": "أشيقر، القرية التراثية",
+   "about": "أيام مهرجان الربيع يتغير حال القرية: قرابة 15 كوفي، وعربات أكل، وطبخ حي، وأكثر من 70 ركن للأسر المنتجة، وركن لحاله لتمر خلاص أشيقر. آخر نسخة كانت من 9 إلى 15 يناير 2026، والموعد الجاي ما لقيناه معلن.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ushaiger%20Heritage%20Village%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A3%D8%B4%D9%8A%D9%82%D8%B1%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "ushaiger-gahwa",
+   "name": "جلسة القهوة والشاي في القرية",
+   "area": "أشيقر، القرية التراثية",
+   "about": "شاي وقهوة عربية في حوش تحت النخل، غير مكان الأكل. ذكرتها مجلة في 2019 وزائر في 2022، وزائر ثاني في يناير 2024 لقى دكان صغير فيه مشروبات. وفي يناير 2026 ذكر موقع أهل البلدة إن بيوت القرية فيها مطاعم ومقاهي، بدون أسماء ولا مواعيد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ushaiger%20Heritage%20Village%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A3%D8%B4%D9%8A%D9%82%D8%B1%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "amasi",
+   "name": "نخبة أماسي الريف",
+   "area": "الفرعة، على طريق أشيقر شقراء",
+   "about": "محطة غداء بين البلدتين، وشركة جولات تحطه في برنامجها بعد شقراء وقبل أشيقر. مشويات وفطاير وسمك وروبيان وأطباق هندية ورز، وفيه جلسات داخل وبرا وقسم عوائل بمدخل لحاله.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%86%D8%AE%D8%A8%D8%A9%20%D8%A3%D9%85%D8%A7%D8%B3%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D9%81%20%D8%A7%D9%84%D9%81%D8%B1%D8%B9%D8%A9%20%D8%B4%D9%82%D8%B1%D8%A7%D8%A1",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "obaidi",
+   "name": "سوق العبيدي",
+   "area": "القصب",
+   "about": "سوق قديم كان للمواشي والمونة، ورجع يشتغل في شتوية القصب: مطابخ أسر تطبخ قدامك، ومخبز الديرة، ودكان الديرة، ومحل لملح القصب. الشتوية من 17 ديسمبر 2026 إلى 6 فبراير 2027، من الخميس إلى السبت.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B9%D8%A8%D9%8A%D8%AF%D9%8A%20%D8%A7%D9%84%D9%82%D8%B5%D8%A8",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "qasab-cafes",
+   "name": "شاهي ناقع وقهوة بدور وقهوة آرت",
+   "area": "القصب، القرية التراثية",
+   "about": "3 مقاهي جوا القرية الطينية، ودليل الموسم الرسمي يقول إنها شغالة طول السنة مو بس أيام المهرجان. تنفعك وقفة بعد ما تشوف الملح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D9%82%D8%B5%D8%A8",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "manee-diwaniya",
+   "name": "ديوانية المنيع",
+   "area": "القصب، القرية التراثية",
+   "about": "مجلس قديم يصبون لك فيه قهوة سعودية ويسولفون عليك عن القصب. مواعيده مربوطة بالموسم والشتوية، وفي موسم نوفمبر 2026 كان من 4 العصر إلى 10 الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%B9%20%D8%A7%D9%84%D9%82%D8%B5%D8%A8",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "hozaima",
+   "name": "مزرعة حزيمة",
+   "area": "القصب",
+   "about": "تحجز قبل وتبات في بيت ريفي وسط المزرعة، وتجني العسل بيدك وتصيد سمك، والعيال بين الحلال. مذكورة ضمن شتوية القصب 2026.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%AD%D8%B2%D9%8A%D9%85%D8%A9%20%D8%A7%D9%84%D9%82%D8%B5%D8%A8",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "noa-marat",
+   "name": "نوا كافيه (Noa)",
+   "area": "مرات، طريق الحجاز",
+   "about": "قهوة وشاي وحلى لمن هو ماسك الطريق. الدليل يذكره يفتح من بدري أيام الأسبوع، ومن الظهر يوم الجمعة والسبت.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Noa%20Cafe%20Marat%20%D9%86%D9%88%D8%A7%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D9%85%D8%B1%D8%A7%D8%AA",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "bella-bun",
+   "name": "بيلا بن (Bella Bun)",
+   "area": "مرات، حي سلمان، شارع الملك خالد",
+   "about": "قهوة وحلى وأكل خفيف، وفيه جلوس وشباك سيارات. مدوّن في الدليل إنه يناسب العيال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Bella%20Bun%20Marat%20%D8%A8%D9%8A%D9%84%D8%A7%20%D8%A8%D9%86%20%D9%85%D8%B1%D8%A7%D8%AA",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "carr-marat",
+   "name": "كار كافيه (Carr Cafe)",
+   "area": "مرات",
+   "about": "قهوة وشاي وحلى ولقمة سريعة، وتاخذها من السيارة إذا مستعجل. الدليل يذكره مفتوح على مدار اليوم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Carr%20Cafe%20Marat%20%D9%83%D8%A7%D8%B1%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D9%85%D8%B1%D8%A7%D8%AA",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "art-marat",
+   "name": "آرت كافيه (Art)",
+   "area": "مرات",
+   "about": "مقهى هادي للجلسة العصرية: قهوة وشاي وحلى، والدليل يذكره يفتح من العصر لين الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Art%20Cafe%20Marat%20%D8%A2%D8%B1%D8%AA%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D9%85%D8%B1%D8%A7%D8%AA",
+   "page": "https://shaqra.naifalduraywish.com/eat.html"
+  }
+ ]
+}

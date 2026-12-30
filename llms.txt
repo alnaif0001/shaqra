@@ -1,0 +1,57 @@
+# أشياء لا تعرفها عن شقراء وأشيقر
+
+> دليل مستقل عن شقراء وأشيقر في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-30
+- بيانات الأماكن بصيغة JSON: https://shaqra.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [كم تبعد أشيقر عن الرياض؟](https://shaqra.naifalduraywish.com/distance-from-riyadh.html): تروح من طريق وترجع من طريق، وتشوف الوشم كله.
+- [طلعة يوم من الرياض إلى شقراء وأشيقر](https://shaqra.naifalduraywish.com/one-day.html): الصبح للسوق، والعصر للنخل.
+- [أوقات أشيقر وشقراء والقصب والرسوم في جدول واحد](https://shaqra.naifalduraywish.com/hours-prices.html): أكثر الأماكن مجانية، وأقلها له دوام مكتوب.
+- [أشيقر وشقراء مع الأطفال](https://shaqra.naifalduraywish.com/kids.html): ملح يلمسونه، وأبواب يعدّونها، وأزقة يضيعون فيها شوي.
+- [مطاعم شقراء وأشيقر](https://shaqra.naifalduraywish.com/restaurants.html): الغداء في شقراء، وأشيقر إذا كان يومك جمعة.
+- [فطور في شقراء](https://shaqra.naifalduraywish.com/breakfast.html): اسمها مصابيب عند جيرانهم، وهنا مراهيف.
+- [كافيهات شقراء ومرات](https://shaqra.naifalduraywish.com/cafes.html): مدينة صغيرة، وقائمة قهوتها المختصة أطول مما تتوقع.
+- [فلفل شقراء](https://shaqra.naifalduraywish.com/shaqra-chili.html): حلو في أوله، وبعدين يعلّمك.
+- [أفضل وقت لزيارة أشيقر وشقراء وتقويم الفعاليات 2027](https://shaqra.naifalduraywish.com/best-time.html): الشتاء للمشي، والصيف للفلفل.
+- [كشتات شقراء والوشم](https://shaqra.naifalduraywish.com/picnic-spots.html): المطر هو اللي يقرر، وأنت تجي بعده بأيام.
+- [ليش سميت شقراء وأشيقر؟](https://shaqra.naifalduraywish.com/why-names.html): لون الأرض صار اسمين.
+- [وثائق أشيقر وأوقافها](https://shaqra.naifalduraywish.com/ushaiger-documents.html): وقف للدلو، ووقف للسراج، ووقف لمن يصيح من الجوع.
+
+## معالم
+- [قرية أشيقر التراثية](https://shaqra.naifalduraywish.com/ushaiger.html): سبعة أحياء من الطين، وكل زقاق فيها آخره نخل.
+- [متاحف أشيقر وشقراء](https://shaqra.naifalduraywish.com/museums.html): بيوت خاصة أغلبها، فاسأل قبل ما توصل.
+- [جبل أشيقر ونخيلها](https://shaqra.naifalduraywish.com/ushaiger-mountain.html): من فوق تفهم البلدة: طين في الوسط، وحزام نخل حوله.
+- [شقراء القديمة](https://shaqra.naifalduraywish.com/shaqra-old-town.html): بلدة تجار، وبعض جدران بيوتها سور قديم.
+- [قصر السبيعي في شقراء](https://shaqra.naifalduraywish.com/subaie-palace.html): مثلثات تصرف المطر، وعناقيد عنب على باب طين.
+- [سوق حليوة وسوق المجلس في شقراء](https://shaqra.naifalduraywish.com/shaqra-souqs.html): سوق ضاق بأهله، فبنوا جنبه سوقًا ثانيًا.
+- [ممالح القصب](https://shaqra.naifalduraywish.com/qasab-salt.html): ماء من بئر، وشمس، وصبر من شهرين إلى أربعة.
+- [شتوية القصب والقرية التراثية](https://shaqra.naifalduraywish.com/qasab-village.html): بلدة الملح والشعراء، وفي شتائها خيام وورش.
+- [مرات وثرمداء وأثيثية](https://shaqra.naifalduraywish.com/marat-tharmada.html): ثلاث وقفات قبل ما توصل شقراء.
+- [الدرب القديم من شقراء إلى أشيقر](https://shaqra.naifalduraywish.com/old-path.html): قبل السيارات كان هذا هو الطريق.
+
+## فصول الدليل
+- [الرئيسية](https://shaqra.naifalduraywish.com/): واجهة الدليل وفهرس الفصول
+- [أسئلة عن شقراء وأشيقر](https://shaqra.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم شقراء وأشيقر](https://shaqra.naifalduraywish.com/landmarks.html): 27 معلمًا في البلدتين وحولهما
+- [قبل ما تجي](https://shaqra.naifalduraywish.com/before.html): 12 نقطة قبل الزيارة
+- [وين تاكل وتتقهوى](https://shaqra.naifalduraywish.com/eat.html): 49 مكانًا للأكل والقهوة
+- [السفرة](https://shaqra.naifalduraywish.com/food.html): 17 صنفًا ومتى تؤكل
+- [الأرض والطرق](https://shaqra.naifalduraywish.com/history.html): الماء والأسوار ودروب القوافل
+- [الرمل والملح](https://shaqra.naifalduraywish.com/nature.html): النفود والروضات والسبخة
+- [الجديد والفعاليات](https://shaqra.naifalduraywish.com/new.html): وش شغال ووش جاي
+- [بالأرقام](https://shaqra.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
+- [الناس والصنعة](https://shaqra.naifalduraywish.com/people.html): الحرف والعادات والكلمات
+- [ترجع معك](https://shaqra.naifalduraywish.com/products.html): 17 منتجًا ووين تلقاها
+- [المسارات](https://shaqra.naifalduraywish.com/routes.html): خمسة مسارات جاهزة
+- [أشياء لا تعرفها](https://shaqra.naifalduraywish.com/secrets.html): 25 معلومة قصيرة
+- [البلدتان اليوم](https://shaqra.naifalduraywish.com/society.html): الجامعة والنادي والترميم
+- [الحكاية](https://shaqra.naifalduraywish.com/story.html): 26 محطة من تاريخ الوشم
+- [الجولة](https://shaqra.naifalduraywish.com/tour.html): مجسم الأرض من فوق
+- [رحلتك](https://shaqra.naifalduraywish.com/trip.html): خطة على مقاسك
+- [عن الدليل](https://shaqra.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
