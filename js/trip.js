@@ -14,7 +14,7 @@ function plan(){var used={},days=s.d==='two'?2:1,out=[];
   if(s.d==='half'){add('lm','am','البداية');add('lm','am','بعدها');add('eat','','استراحة')}
   else{add('eat','','الفطور');add('lm','am',SL.am);add('lm','am','قبل الظهر');add('lm','pm',SL.pm);add('eat','','قهوة أو عشاء');add('lm','night',SL.night)}
   out.push(D)}return out}
-function im(p){return p.im?'<div class="im"><img src="img/'+esc(p.im)+'.jpg" alt="'+esc(p.al)+'" loading="lazy" decoding="async"></div>':'<div class="im ty">'+esc(p.n)+'</div>'}
+function im(p){return p.im?'<div class="im"><img src="img/'+esc(p.im)+'.jpg" alt="'+esc(p.al)+'" loading="lazy" decoding="async">'+(window.PCR&&PCR[p.im]?'<small class="pcr ov" data-u="'+PCR[p.im][1]+'">'+esc(PCR[p.im][0])+'</small>':'')+'</div>':'<div class="im ty">'+esc(p.n)+'</div>'}
 function why(p){var a=s.i.filter(function(k){return p.l.indexOf(k)>-1}).map(function(k){return C.likes[k]});return a.length?'لأنك تبي '+a.join(' و')+'. ':''}
 function draw(){var P=plan(),n=0;
  d.getElementById('days').innerHTML=P.map(function(D,k){return(P.length>1?'<h3 class="day">'+(k?'اليوم الثاني':'اليوم الأول')+'</h3>':'')+D.map(function(r){n++;var p=r[1];
