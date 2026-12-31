@@ -40,7 +40,7 @@
 - [أسئلة عن شقراء وأشيقر](https://shaqra.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
 - [معالم شقراء وأشيقر](https://shaqra.naifalduraywish.com/landmarks.html): 27 معلمًا في البلدتين وحولهما
 - [قبل ما تجي](https://shaqra.naifalduraywish.com/before.html): 12 نقطة قبل الزيارة
-- [وين تاكل وتتقهوى](https://shaqra.naifalduraywish.com/eat.html): 49 مكانًا للأكل والقهوة
+- [وين تاكل وتتقهوى](https://shaqra.naifalduraywish.com/eat.html): 50 مكانًا للأكل والقهوة
 - [السفرة](https://shaqra.naifalduraywish.com/food.html): 17 صنفًا ومتى تؤكل
 - [الأرض والطرق](https://shaqra.naifalduraywish.com/history.html): الماء والأسوار ودروب القوافل
 - [الرمل والملح](https://shaqra.naifalduraywish.com/nature.html): النفود والروضات والسبخة
